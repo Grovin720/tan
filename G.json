@@ -1,7 +1,7 @@
 {
-  "spider": "./jar/spider.jar;md5;bdad398303a38c5ae0715baf490fa484",
+  "spider": "./jar/spider.jar;md5;443ed322062ff4945c34de48a5b16c35",
   "lives": [
-    {"name": "TV","type": 0,"url": "https://gitee.com/grovin/Xu/raw/main/K2.json","playerType": 1,"ua": "okhttp/3.8.1","epg": "http://epg.112114.xyz/?ch={name}&date={date}","logo": "https://epg.112114.xyz/logo/{name}.png"},
+    {"name": "TV","type": 0,"url": "https://tan-9fh.pages.dev/K2.m3u","playerType": 1,"ua": "okhttp/3.8.1","epg": "http://epg.112114.xyz/?ch={name}&date={date}","logo": "https://epg.112114.xyz/logo/{name}.png"},
     {"name": "AutoTV","type": 0,"url": "https://gitee.com/grovin/tan/raw/main/K2.m3u","playerType": 1,"ua": "okhttp/3.8.1","epg": "http://epg.112114.xyz/?ch={name}&date={date}","logo": "https://epg.112114.xyz/logo/{name}.png"}
   ],
   "wallpaper": "https://qist.cc/api/api.php",
