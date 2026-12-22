@@ -141,6 +141,7 @@ jobs:
           fi
 
       - name: Mirror to Gitee
+        if: false
         env:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
           GITEE_USER: ${{ secrets.GITEE_USERNAME }}
